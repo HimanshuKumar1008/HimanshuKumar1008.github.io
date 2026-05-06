@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Himanshu Kumar — Data Analyst Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Decorative SVG blob -->
+  <svg class="decor" width="520" height="520" viewBox="0 0 600 600" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden>
+    <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#7b61ff"/><stop offset="1" stop-color="#00d4ff"/></linearGradient></defs>
+    <g opacity="0.9"><path d="M421.5 60.7C469.8 71 522 104.3 545 151.2C568 198.1 562 256.6 532 299.1C502 341.7 448 358.4 401.1 376.2C354.2 394.1 314.4 413.1 269.9 416.6C225.3 420 176.9 408 141.7 377.4C106.6 346.8 84.6 297.6 78.9 248.8C73.1 200 83.6 151.6 111 116.9C138.4 82.2 182.5 61.2 230.1 51.2C277.7 41.1 373.2 50.4 421.5 60.7Z" fill="url(#g)"/></g>
+  </svg>
+
+  <!-- NAV -->
+  <nav>
+    <div class="brand">
+      <div class="logo">HK</div>
+      <div>
+        <div class="name">Himanshu Kumar</div>
+        <small>Data Analyst</small>
+      </div>
+    </div>
+
+    <div class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#achievements" class="nav-link">Achievements</a>
+      <a href="#internships" class="nav-link">Internships</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </div>
+
+    <div class="controls">
+      <!-- Place this in your HTML -->
+      <button class="btn btn-ghost" id="themeToggle" title="Toggle theme">🌙</button>
+      <button class="btn btn-primary" onclick="downloadResume()">Resume</button>
+      <button class="hamburger" id="hamburger">☰</button>
+    </div>
+  </nav>
+
+  <main>
+    <!-- HERO -->
+    <div class="grid-hero" id="home">
+      <section class="card-hero reveal">
+        <span class="badge">Open to work • Data Analyst</span>
+        <h1>Hi, I'm <span style="color:var(--accent)">Himanshu Kumar</span> — <span class="typing" id="typing">Data Analyst</span></h1>
+        <p class="lead">I turn raw data into clear insights & decisions. Expert in SQL, Power BI, Excel, and Python (Pandas, Numpy). I build dashboards, forecasts, and automation that help teams act faster.</p>
+
+        <div class="cta-row">
+          <button class="btn btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Hire Me</button>
+          <button class="btn btn-ghost" onclick="document.getElementById('projects').scrollIntoView({behavior:'smooth'})">See Projects</button>
+          <button class="btn btn-ghost" onclick="copyEmail()">Copy Email</button>
+        </div>
+
+        <div class="chips">
+          <div class="chip">SQL</div>
+          <div class="chip">Power BI</div>
+          <div class="chip">Python</div>
+          <div class="chip">Excel</div>
+          <div class="chip">Tableau</div>
+        </div>
+
+        <!-- quick summary cards -->
+        <div style="display:flex;gap:12px;margin-top:18px;flex-wrap:wrap">
+          <div style="flex:1;min-width:160px;background:var(--glass);padding:12px;border-radius:12px">
+            <div style="font-size:13px;color:var(--muted)">Experience</div>
+            <div style="font-weight:800;font-size:18px">Intern & Projects</div>
+          </div>
+          <div style="flex:1;min-width:160px;background:var(--glass);padding:12px;border-radius:12px">
+            <div style="font-size:13px;color:var(--muted)">Looking for</div>
+            <div style="font-weight:800;font-size:18px">Data Analyst roles</div>
+          </div>
+        </div>
+      </section>
+
+      <aside class="profile-card reveal">
+        <div class="avatar">HK</div>
+        <h3>Himanshu Kumar</h3>
+        <div class="muted">Data Analyst • BCA • Internship @ Creambell</div>
+
+        <div class="stats">
+          <div class="stat"><strong id="projCount">0</strong><small class="muted">Projects</small></div>
+          <div class="stat"><strong id="dashCount">0</strong><small class="muted">Dashboards</small></div>
+          <div class="stat"><strong id="expYears">0</strong><small class="muted">Months</small></div>
+        </div>
+
+        <div class="spark-wrap">
+          <canvas id="spark" class="spark" width="300" height="60" aria-label="sample sparkline"></canvas>
+        </div>
+
+        <div style="margin-top:12px">
+          <a href="#" class="btn btn-ghost" style="margin-right:8px">GitHub</a>
+          <a href="#" class="btn btn-ghost">LinkedIn</a>
+        </div>
+      </aside>
+    </div>
+
+    <!-- ABOUT -->
+    <section id="about" class="reveal">
+      <h2>About</h2>
+      <p class="muted">I am Himanshu Kumar, a motivated and detail-oriented aspiring Data Analyst with a Bachelor’s degree in Computer Applications (BCA) from Sushant University. I specialize in transforming complex datasets into actionable insights using Power BI, Excel, SQL, and Python. <br><br>
+
+      Through internships and projects, I have gained hands-on experience in data cleaning, visualization, trend analysis, and dashboard creation, helping organizations make data-driven decisions. I am passionate about leveraging data to solve real-world business problems and continuously expanding my knowledge of advanced analytics techniques.<br><br>
+
+      I aim to contribute to organizations by providing clear, insightful, and impactful analyses that support strategic decision-making and business growth</p><br><br>
+      <div style="display:flex;gap:10px;margin-top:12px;flex-wrap:wrap">
+        <div class="chip">VS Code</div><div class="chip">Python</div><div class="chip">SQL</div><div class="chip">Power BI</div><div class="chip">MS Excel</div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="reveal">
+      <h2>Skills</h2>
+      <div class="skills-grid" style="margin-top:12px">
+        <div class="skill">
+          <div class="ring" style="--p:92">92%</div>
+          <div>
+            <strong>SQL</strong>
+            <small class="muted">Complex queries, window functions, optimization</small>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div class="ring" style="--p:86">86%</div>
+          <div>
+            <strong>Power BI</strong>
+            <small class="muted">DAX, data modelling, interactive reports</small>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div class="ring" style="--p:78">78%</div>
+          <div>
+            <strong>Python</strong>
+            <small class="muted">pandas, visualization, basic modelling</small>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div class="ring" style="--p:92">92%</div>
+          <div>
+            <strong>Excel</strong>
+            <small class="muted">Pivot, power query, macros</small>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div class="ring" style="--p:80">80%</div>
+          <div>
+            <strong>Data Viz</strong>
+            <small class="muted">Storytelling, dashboards, chart selection</small>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div class="ring" style="--p:70">70%</div>
+          <div>
+            <strong>Tableau</strong>
+            <small class="muted">Basic dashboards & publishing</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="reveal">
+      <h2>Selected Projects</h2>
+      <div class="proj-controls" style="margin-top:8px">
+        <button class="chip-filter" data-filter="all">All</button>
+        <button class="chip-filter" data-filter="powerbi">Power BI</button>
+        <button class="chip-filter" data-filter="python">Python</button>
+        <button class="chip-filter" data-filter="sql">SQL</button>
+        <button class="chip-filter" data-filter="excel">MS Excel</button>
+      </div> <br> <br>
+
+      <div class="proj-grid" id="projGrid">
+        <article class="proj" data-type="powerbi" data-title="Retail Sales Dashboard" data-desc="Interactive Power BI dashboard with regional KPIs, drill-throughs and month-over-month analysis." data-img="https://via.placeholder.com/900x600">
+          <img src="https://via.placeholder.com/900x600" alt="Retail Dashboard">
+          <div class="overlay"><button class="btn btn-primary" onclick="openProject(event,this)">Open</button></div>
+          <div class="meta"><strong>Retail Sales Dashboard</strong><div class="muted">Power BI • DAX</div></div>
+        </article>
+
+        <article class="proj" data-type="python" data-title="Demand Forecasting" data-desc="Time-series forecasting using Prophet & ARIMA; visualization and evaluation for product demand." data-img="https://via.placeholder.com/900x600">
+          <img src="https://via.placeholder.com/900x600" alt="Forecast">
+          <div class="overlay"><button class="btn btn-primary" onclick="openProject(event,this)">Open</button></div>
+          <div class="meta"><strong>Demand Forecasting</strong><div class="muted">Python • Prophet</div></div>
+        </article>
+
+        <article class="proj" data-type="sql" data-title="ETL Automation" data-desc="Scheduled SQL scripts to create daily reporting tables and automate key metrics generation." data-img="https://via.placeholder.com/900x600">
+          <img src="https://via.placeholder.com/900x600" alt="ETL">
+          <div class="overlay"><button class="btn btn-primary" onclick="openProject(event,this)">Open</button></div>
+          <div class="meta"><strong>ETL Automation</strong><div class="muted">SQL • Automation</div></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section id="achievements" class="reveal">
+      <h2>Achievements</h2>
+      <div class="timeline" style="margin-top:12px">
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <strong>Top 5% — Kaggle Retail Challenge</strong>
+            <div class="muted">Applied predictive modelling to reduce stockouts (2024)</div>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <strong>Power BI Certified Project</strong>
+            <div class="muted">Built an enterprise sales dashboard for a retail client (2023)</div>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <strong>Excel Automation Hackathon — Winner</strong>
+            <div class="muted">Saved ~8 hours/week via automation (2022)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERNSHIPS -->
+    <section id="internships" class="reveal">
+      <h2>Internship Experience</h2>
+      <div class="acc" style="margin-top:12px">
+        <div class="acc-item">
+          <div class="acc-head">
+            <div>
+              <strong>Data Analyst Intern — Creambell</strong>
+              <div class="muted">May 2025 — Present</div>
+            </div>
+            <div class="muted">View</div>
+          </div>
+          <div class="acc-body">
+            <p><strong>Responsibilities:</strong></p>
+            <ul>
+              <li>Built daily sales dashboards in Power BI used by Ops & Sales.</li>
+              <li>SQL-based ETL to clean transactional data for reporting.</li>
+              <li>Automated Excel macros for monthly reconciliations.</li>
+            </ul>
+            <p class="muted"><strong>Impact:</strong> Reduced reporting time by ~50% and improved actionable insights cadence.</p>
+          </div>
+        </div>
+
+        <div class="acc-item">
+          <div class="acc-head">
+            <div>
+              <strong>Analytics Intern — Summer Project</strong>
+              <div class="muted">Jan 2024 — Apr 2024</div>
+            </div>
+            <div class="muted">View</div>
+          </div>
+          <div class="acc-body">
+            <p class="muted">Performed EDA, cohort analysis for promotions, and presented recommendations — helped optimize campaign-targeting.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="reveal">
+      <h2>Contact</h2>
+      <div class="contact-grid" style="margin-top:12px">
+        <div>
+          <form id="contactForm">
+            <div class="input"><input id="name" type="text" placeholder=" " required><label class="floating">Your full name</label></div>
+            <div class="input"><input id="email" type="email" placeholder=" " required><label class="floating">Email address</label></div>
+            <div class="input"><textarea id="message" rows="5" placeholder=" "></textarea><label class="floating">Why do you want to connect?</label></div>
+            <div style="display:flex;gap:8px;align-items:center">
+              <button class="btn btn-primary" type="submit">Send Message</button>
+              <button class="btn btn-ghost" type="button" onclick="downloadResume()">Download Resume</button>
+            </div>
+          </form>
+        </div>
+
+        <aside style="padding:12px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.01), transparent)">
+          <h3 style="margin:0 0 8px">Reach me</h3>
+          <div class="muted">Email</div><strong id="emailText">kmr.himanshu099@gmail.com</strong>
+          <div style="margin-top:8px" class="muted">Phone</div><strong>+91 8376076894</strong>
+          <div style="margin-top:8px" class="muted">Location</div><strong>Gurugram, India</strong>
+          <div style="margin-top:12px" class="muted">Open to internships & full-time Data Analyst roles</div>
+        </aside>
+      </div>
+    </section>
+
+  </main>
+
+  <footer style="text-align:center;padding:18px;color:var(--muted)">© <span id="year"></span> Himanshu Kumar — Data Analyst</footer>
+
+  <!-- modal, toast, back-top -->
+  <div id="modalBack" class="modal-back"><div class="modal" role="dialog" aria-modal="true"><header style="display:flex;justify-content:space-between;align-items:center"><div><h3 id="mTitle">Title</h3><small id="mTech" class="muted"></small></div><button id="mClose" class="btn btn-ghost">Close</button></header><div style="margin-top:12px"><img id="mImg" src="" alt="" style="width:100%;height:320px;object-fit:cover;border-radius:8px"/><p id="mDesc" style="margin-top:10px;color:var(--muted)"></p><div style="display:flex;justify-content:flex-end;margin-top:8px"><a id="mLink" class="btn btn-primary" href="#" target="_blank">Open</a></div></div></div></div>
+  <div id="toast" class="toast">Message sent — thank you!</div>
+  <button id="topBtn" class="top-btn" title="Back to top">↑</button>
+
+  <script src="script.js"></script>
+
+
+</body>
+</html>
